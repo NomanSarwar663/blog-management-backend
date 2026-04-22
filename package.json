@@ -1,0 +1,36 @@
+{
+  "name": "blog-management-backend",
+  "version": "1.0.0",
+  "description": "The backend of the Blog management app",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test",
+    "test:api": "node scripts/smoke-test-apis.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NomanSarwar663/blog-management-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NomanSarwar663/blog-management-backend/issues"
+  },
+  "homepage": "https://github.com/NomanSarwar663/blog-management-backend#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "joi": "^18.1.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.5.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.0.1",
+    "nodemon": "^3.1.14"
+  }
+}
